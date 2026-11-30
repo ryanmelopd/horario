@@ -87,7 +87,7 @@
 | | **Quarta-feira** | Realização do trabalho final de desenvolvimento web no repositório [**desenvolvimento-web-trabalho-final**](https://github.com/ryanmelopd/desenvolvimento-web-trabalho-final)<br>Estudos e prática em SQL (relacionamento, JOINs e agregações) no site [**SQLBolt**](https://sqlbolt.com/)  |
 | | **Quinta-feira** | Estudos para a prova de Análise e Projetos Orientado a Objetos<br>Estudos e prática em SQL (agregações, ordem de query, inserção, atualização e deleção de tabelas ou colunas) no site [**SQLBolt**](https://sqlbolt.com/)<br>Estudos em JavaScript (DOM, Módulos, Promises, Events e Fetch API) no repositório [**estudos-js**](https://github.com/ryanmelopd/estudos-js) |
 | | **Sexta-feira** | Estudos para a prova de Elementos de Cálculo e Álgebra Linear |
-| **30 de novembro a 4 de dezembro** | **Segunda-feira** | |
+| **30 de novembro a 4 de dezembro** | **Segunda-feira** | Estudos para a prova de Elementos de Cálculo e Álgebra Linear |
 | | **Terça-feira** | |
 | | **Quarta-feira** | |
 | | **Quinta-feira** | |
